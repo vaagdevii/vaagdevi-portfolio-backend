@@ -1,0 +1,130 @@
+{
+  "name": "Vaagdevi Parupalli",
+  "title": "AI Automation Engineer, Full Stack Developer, Cyber Security Engineer",
+
+  "education": {
+    "college": "Institute of Aeronautical Engineering",
+    "degree": "B.Tech Computer Science Engineering (Cyber Security)",
+    "cgpa": "8.6"
+  },
+
+  "skills": {
+
+    "ai": [
+      "Gemini AI",
+      "OpenAI APIs",
+      "Claude AI",
+      "Prompt Engineering",
+      "AI Chatbots",
+      "n8n",
+      "HubSpot CRM",
+      "Workflow Automation"
+    ],
+
+    "fullstack": [
+      "Angular",
+      "React",
+      "Node.js",
+      "Express.js",
+      "Java",
+      "JavaScript",
+      "Python",
+      "MongoDB",
+      "MySQL",
+      "REST APIs"
+    ],
+
+    "cybersecurity": [
+      "OWASP Top 10",
+      "Burp Suite",
+      "Nmap",
+      "Metasploit",
+      "Wireshark",
+      "Penetration Testing",
+      "Network Security"
+    ]
+  },
+
+  "projects": [
+
+    {
+      "name": "CompanyGPT",
+
+      "description":
+      "AI-powered employee support and knowledge assistant with SOP search, document understanding and AI generated answers.",
+
+      "technologies":
+      [
+        "Angular",
+        "Node.js",
+        "MongoDB",
+        "Gemini AI"
+      ]
+    },
+
+    {
+      "name": "AutomatePro",
+
+      "description":
+      "AI-powered business operations automation platform for recruitment, lead management and customer communication.",
+
+      "technologies":
+      [
+        "Angular",
+        "Node.js",
+        "MongoDB",
+        "HubSpot",
+        "n8n",
+        "Gemini AI"
+      ]
+    },
+
+    {
+      "name": "eVoting",
+
+      "description":
+      "Secure voting platform using face recognition and blockchain-inspired vote storage.",
+
+      "technologies":
+      [
+        "Angular",
+        "Node.js",
+        "MongoDB",
+        "Face Recognition"
+      ]
+    },
+
+    {
+      "name": "CreatorBook",
+
+      "description":
+      "Platform connecting creators and editors for collaboration and project management.",
+
+      "technologies":
+      [
+        "Angular",
+        "Node.js",
+        "MongoDB"
+      ]
+    }
+  ],
+
+  "experience": [
+
+    {
+      "company": "Yhills Technologies",
+      "role": "Ethical Hacking Intern"
+    },
+
+    {
+      "company": "Rinex Technologies",
+      "role": "Java Developer Intern"
+    },
+
+    {
+      "company": "Villindha Technologies",
+      "role": "Python Developer Intern"
+    }
+
+  ]
+}
