@@ -8,9 +8,9 @@
     "dev": "nodemon server.js"
   },
   "dependencies": {
-    "@google/generative-ai": "^latest",
-    "cors": "^latest",
-    "dotenv": "^latest",
-    "express": "^latest"
+    "@google/generative-ai": "^0.24.1",
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest"
   }
 }
